@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Skill Exchange Programme | Peer Learning, Notes & WhatsApp AI Bot</title>
+  <meta name="description" content="Peer-led video tutorials, structured PDF notes, and instant WhatsApp AI doubt resolution for college learners — Lovely Professional University (INT335 Design Thinking)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Student Skill Exchange Programme Home">
+        <span class="brand-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>SkillExchange</strong>
+          <small>LPU • INT335</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#hub" class="nav-link active" data-section="hub">Skill Hub</a>
+        <a href="#prs-ai" class="nav-link" data-section="prs-ai">PRS &amp; AI Engine</a>
+        <a href="#journey" class="nav-link" data-section="journey">Design Thinking</a>
+        <a href="#whatsapp-alerts" class="nav-link" data-section="whatsapp-alerts">WhatsApp Bot</a>
+        <a href="#team" class="nav-link" data-section="team">Team</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-icon search-trigger" id="openCmdBtn" title="Quick Search (Ctrl+K)" aria-label="Open quick navigation search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="hide-sm">Search</span>
+          <kbd class="hide-md">Ctrl K</kbd>
+        </button>
+
+        <button class="btn-icon" id="themeToggle" title="Toggle Dark/Light Theme" aria-label="Toggle color theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button class="btn btn-primary btn-sm hide-xs" id="openContributeBtn">
+          <span>+ Share Skill</span>
+        </button>
+
+        <button class="btn-icon mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-content">
+      <a href="#hub" class="mobile-nav-link">Skill Hub (Videos &amp; Notes)</a>
+      <a href="#prs-ai" class="mobile-nav-link">PRS &amp; AI Engine</a>
+      <a href="#journey" class="mobile-nav-link">Design Thinking Process</a>
+      <a href="#whatsapp-alerts" class="mobile-nav-link">WhatsApp AI Bot &amp; Alerts</a>
+      <a href="#team" class="mobile-nav-link">Team &amp; LPU Details</a>
+      <button class="btn btn-primary full-width" id="mobileContributeBtn">+ Share Tutorial / Notes</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge-row">
+            <span class="pill pill-primary">
+              <span class="pulse-dot"></span>
+              Lovely Professional University • School of CSE
+            </span>
+            <span class="pill pill-outline">INT335: Design Thinking (2026–27)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Student Skill <span class="gradient-text">Exchange</span> Programme
+          </h1>
+
+          <p class="hero-subtitle">
+            Bridging fast-paced classroom lectures with <strong>peer-led video tutorials</strong>,
+            <strong>structured PDF notes</strong>, and an instant <strong>WhatsApp AI doubt bot</strong> —
+            unified around every subject and unit.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#hub" class="btn btn-primary btn-lg">
+              <span>Explore Skill Hub</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <button class="btn btn-whatsapp btn-lg" id="heroOpenWaBotBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>WhatsApp AI Bot &amp; Alerts</span>
+            </button>
+            <button class="btn btn-ghost btn-lg" id="shareProjectBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <span>Share Link</span>
+            </button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value" id="statTutorials">6</span>
+              <span class="stat-label">Peer Modules</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">3-in-1</span>
+              <span class="stat-label">Video + Notes + Chat</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">PRS</span>
+              <span class="stat-label">0.4Rv + 0.3Dp + 0.3Aw</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Architecture Visual Card -->
+        <div class="hero-visual reveal delay-1">
+          <div class="tri-modal-card">
+            <div class="tri-header">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="mono-tag">tri-modal-sync.live</span>
+              <span class="status-badge" id="waConnectionBadge">Alert Ready</span>
+            </div>
+
+            <div class="tri-flow">
+              <div class="flow-node node-video">
+                <div class="node-icon">▶</div>
+                <div>
+                  <strong>1. Tutorial Video Hub</strong>
+                  <p>Chapter timestamps, speed control &amp; peer clarity score (Rv)</p>
+                </div>
+                <span class="node-weight">40% PRS</span>
+              </div>
+
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node node-notes">
+                <div class="node-icon">📄</div>
+                <div>
+                  <strong>2. Notes PDF Slot</strong>
+                  <p>Paired formula sheets, AI transcripts &amp; verified downloads (Dp)</p>
+                </div>
+                <span class="node-weight">30% PRS</span>
+              </div>
+
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+
+              <div class="flow-node node-whatsapp">
+                <div class="node-icon">💬</div>
+                <div>
+                  <strong>3. WhatsApp AI Doubt Bot</strong>
+                  <p>Subject groups, instant timestamp replies &amp; real-time alerts (Aw)</p>
+                </div>
+                <span class="node-weight">30% PRS</span>
+              </div>
+            </div>
+
+            <div class="tri-footer">
+              <span>Reciprocal Skill Barter: Learn weak topics • Teach strong ones</span>
+              <button class="mini-action" id="triggerQuickTestAlert">Test Alert →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive Skill Exchange Hub -->
+    <section class="section" id="hub">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Interactive MVP Prototype</span>
+            <h2>Tri-Modal Skill Exchange Hub</h2>
+            <p>Filter by semester, course code, or unit. Watch a peer tutorial, grab its paired PDF notes, and resolve doubts via the WhatsApp AI Bot.</p>
+          </div>
+          <div class="hub-controls-right">
+            <button class="btn btn-outline btn-sm" id="resetFiltersBtn">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Discovery Filter Bar -->
+        <div class="filter-bar reveal">
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="hubSearchInput" placeholder="Search topic, course code (e.g., CSE205, INT335, Trees, Normalization)..." aria-label="Search topics or course codes" />
+          </div>
+
+          <div class="filter-selects">
+            <select id="semesterFilter" aria-label="Filter by semester">
+              <option value="all">All Semesters</option>
+              <option value="Sem 1">Semester 1</option>
+              <option value="Sem 2">Semester 2</option>
+              <option value="Sem 3">Semester 3</option>
+              <option value="Sem 4">Semester 4</option>
+            </select>
+
+            <select id="courseFilter" aria-label="Filter by course code">
+              <option value="all">All Subjects</option>
+            </select>
+
+            <select id="sortFilter" aria-label="Sort resources">
+              <option value="prs">Sort: Highest PRS</option>
+              <option value="clarity">Sort: Video Clarity (Rv)</option>
+              <option value="downloads">Sort: Notes Utility (Dp)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Topic Cards Grid -->
+        <div class="resource-grid" id="resourceGrid"></div>
+
+        <!-- Active 3-Slot Synchronized Workspace -->
+        <div class="workspace-panel reveal" id="activeWorkspace">
+          <div class="workspace-topbar">
+            <div class="ws-title-group">
+              <span class="pill pill-primary" id="wsCourseBadge">CSE205 • Unit 3</span>
+              <h3 id="wsTopicTitle">AVL Trees &amp; Rotations Step-by-Step</h3>
+              <span class="ws-meta" id="wsMentorMeta">Peer Mentor: Amit Shukla • PRS Score: 92/100</span>
+            </div>
+            <div class="ws-topbar-actions">
+              <button class="btn btn-outline btn-sm" id="wsUpvoteBtn">
+                ▲ Upvote Clarity (<span id="wsUpvoteCount">48</span>)
+              </button>
+              <button class="btn btn-whatsapp btn-sm" id="wsNotifyBtn">
+                🔔 Send Alert to WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <div class="three-slot-grid">
+            <!-- Slot 1: Tutorial Video Hub -->
+            <div class="slot-card slot-video">
+              <div class="slot-head">
+                <span class="slot-tag">Slot 1 • Tutorial Video Hub</span>
+                <div class="speed-controls" role="group" aria-label="Playback speed">
+                  <button class="speed-btn active" data-speed="1x">1x</button>
+                  <button class="speed-btn" data-speed="1.25x">1.25x</button>
+                  <button class="speed-btn" data-speed="1.5x">1.5x</button>
+                  <button class="speed-btn" data-speed="2x">2x</button>
+                </div>
+              </div>
+
+              <div class="video-stage" id="videoStage">
+                <div class="video-overlay-ui">
+                  <div class="video-chip" id="videoCurrentChapter">Chapter 1 • 00:00</div>
+                  <button class="play-toggle-btn" id="videoPlayToggle" aria-label="Play or pause tutorial preview">
+                    <span id="playIcon">▶</span>
+                  </button>
+                  <div class="video-caption-bar" id="videoCaptionBar">
+                    Click a chapter timestamp below or press Play to preview the peer explanation.
+                  </div>
+                </div>
+                <div class="video-progress-track">
+                  <div class="video-progress-fill" id="videoProgressFill"></div>
+                </div>
+              </div>
+
+              <div class="chapter-list" id="chapterList"></div>
+            </div>
+
+            <!-- Slot 2: Notes PDF Slot -->
+            <div class="slot-card slot-notes">
+              <div class="slot-head">
+                <span class="slot-tag">Slot 2 • Notes PDF Slot</span>
+                <span class="mono-tag" id="notesFileName">AVL_Cheatsheet.pdf</span>
+              </div>
+
+              <div class="notes-preview-box">
+                <div class="notes-summary-head">
+                  <strong id="notesTitle">Structured Revision Sheet</strong>
+                  <span class="badge-ai">AI Auto-Summary Ready</span>
+                </div>
+                <ul class="notes-key-points" id="notesKeyPoints"></ul>
+                <div class="formula-box" id="notesFormulaBox"></div>
+              </div>
+
+              <div class="notes-actions">
+                <button class="btn btn-primary btn-sm" id="downloadNotesBtn">
+                  ⬇ Download Study Sheet
+                </button>
+                <button class="btn btn-outline btn-sm" id="aiSummarizeBtn">
+                  ✨ AI Transcript Summary
+                </button>
+                <button class="btn btn-ghost btn-sm" id="helpfulNotesBtn">
+                  👍 Helpful (<span id="notesHelpfulCount">64</span>)
+                </button>
+              </div>
+            </div>
+
+            <!-- Slot 3: WhatsApp Bridge & AI Doubt Bot -->
+            <div class="slot-card slot-whatsapp">
+              <div class="slot-head">
+                <span class="slot-tag">Slot 3 • WhatsApp Bridge</span>
+                <span class="wa-live-pill">AI Bot Online</span>
+              </div>
+
+              <div class="wa-group-banner">
+                <div>
+                  <strong id="waGroupName">CSE205 Data Structures Doubt Hub</strong>
+                  <p id="waGroupMeta">Instant peer + AI bot replies for this topic</p>
+                </div>
+                <a href="#whatsapp-alerts" class="btn btn-whatsapp btn-xs" id="joinWaGroupBtn">Connect Group</a>
+              </div>
+
+              <div class="wa-chat-feed" id="waChatFeed" aria-live="polite"></div>
+
+              <form class="wa-chat-input-row" id="waSlotChatForm">
+                <input type="text" id="waSlotInput" placeholder="Ask a doubt (e.g., LL vs LR rotation?)..." required />
+                <button type="submit" class="btn btn-whatsapp btn-sm">Ask AI</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: PRS Ranking Formula & AI Capabilities -->
+    <section class="section section-alt" id="prs-ai">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Smart Ranking &amp; AI Layer</span>
+            <h2>Peer Resource Quality &amp; Relevance Score (PRS)</h2>
+            <p>Resources are ranked transparently using video clarity, PDF utility, and WhatsApp mentor responsiveness.</p>
+          </div>
+        </div>
+
+        <div class="prs-layout">
+          <!-- Interactive PRS Calculator -->
+          <div class="card prs-calc-card reveal">
+            <div class="formula-banner">
+              <code>PRS = 0.4·Rv + 0.3·Dp + 0.3·Aw</code>
+            </div>
+
+            <div class="slider-group">
+              <label for="sliderRv">
+                <span><strong>Rv</strong> — Video Clarity &amp; Watch Completion (40%)</span>
+                <span class="mono-val" id="valRv">88</span>
+              </label>
+              <input type="range" id="sliderRv" min="0" max="100" value="88" />
+            </div>
+
+            <div class="slider-group">
+              <label for="sliderDp">
+                <span><strong>Dp</strong> — PDF Utility &amp; Verified Downloads (30%)</span>
+                <span class="mono-val" id="valDp">92</span>
+              </label>
+              <input type="range" id="sliderDp" min="0" max="100" value="92" />
+            </div>
+
+            <div class="slider-group">
+              <label for="sliderAw">
+                <span><strong>Aw</strong> — WhatsApp Chat Activity &amp; Mentor Speed (30%)</span>
+                <span class="mono-val" id="valAw">85</span>
+              </label>
+              <input type="range" id="sliderAw" min="0" max="100" value="85" />
+            </div>
+
+            <div class="prs-result-box">
+              <div>
+                <span class="prs-result-label">Computed PRS Score</span>
+                <div class="prs-score-display"><span id="prsComputed">88.3</span><small>/ 100</small></div>
+              </div>
+              <span class="pill pill-primary" id="prsTierBadge">Top Peer Resource</span>
+            </div>
+          </div>
+
+          <!-- 3 Proposed AI Enhancements -->
+          <div class="ai-cards-stack">
+            <article class="card ai-feature-card reveal">
+              <div class="ai-icon">🎙️</div>
+              <div>
+                <h3>Auto-PDF Note Generator &amp; Summarizer</h3>
+                <p>Speech-to-text transcribes peer-recorded tutorial videos and uses NLP to extract structured bullet notes and key formulas automatically.</p>
+              </div>
+            </article>
+
+            <article class="card ai-feature-card reveal delay-1">
+              <div class="ai-icon">🤖</div>
+              <div>
+                <h3>WhatsApp AI Doubt Bot</h3>
+                <p>Detects repeated doubts in subject WhatsApp groups and replies instantly with matching video timestamps, PDF links, and real-time webhook alerts.</p>
+              </div>
+            </article>
+
+            <article class="card ai-feature-card reveal delay-2">
+              <div class="ai-icon">🎯</div>
+              <div>
+                <h3>Smart Peer Recommender &amp; Matching</h3>
+                <p>Matches learners struggling on weak topics with top-rated peer mentors based on search history, topic tags, and PRS scores.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Design Thinking Journey & Architecture -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">INT335 Design Thinking Report</span>
+            <h2>Project Architecture &amp; Design Process</h2>
+            <p>Explore the problem framing, 5-step student journey map, POV/HMW statements, and real-world considerations from our project report.</p>
+          </div>
+        </div>
+
+        <div class="dt-tabs reveal" role="tablist" aria-label="Design Thinking Sections">
+          <button class="dt-tab active" data-tab="tab-problem" role="tab" aria-selected="true">Problem &amp; POV</button>
+          <button class="dt-tab" data-tab="tab-journey" role="tab" aria-selected="false">5-Step Journey Map</button>
+          <button class="dt-tab" data-tab="tab-arch" role="tab" aria-selected="false">Solution Architecture</button>
+          <button class="dt-tab" data-tab="tab-scope" role="tab" aria-selected="false">Constraints &amp; Future</button>
+        </div>
+
+        <div class="dt-panels reveal">
+          <div class="dt-panel active" id="tab-problem">
+            <div class="two-col-grid">
+              <div class="card">
+                <h3>Core Classroom Challenges</h3>
+                <ul class="clean-list">
+                  <li><strong>Lecture Pacing Mismatch:</strong> Complex syllabus units covered rapidly in limited classroom hours.</li>
+                  <li><strong>Lack of Relatable Explanations:</strong> Students need step-by-step walkthroughs from peers who mastered the topic.</li>
+                  <li><strong>Disconnected Resources:</strong> Videos, PDFs, and doubt chats sit on separate platforms.</li>
+                  <li><strong>Societal Impact:</strong> Rising academic backlogs, external coaching costs, and classroom hesitation due to fear of peer judgment.</li>
+                </ul>
+              </div>
+              <div class="card highlight-card">
+                <h3>Point of View (POV) &amp; How Might We</h3>
+                <p class="quote-block">
+                  “How might we bring peer tutorial videos, structured PDF notes and subject-wise doubt support together so college learners can understand difficult topics and continue learning beyond classroom hours?”
+                </p>
+                <div class="hmw-chips">
+                  <span>Organize by semester &amp; unit</span>
+                  <span>Attach notes directly to video</span>
+                  <span>After-hours doubt chat</span>
+                  <span>Reciprocal learn-and-teach badges</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dt-panel" id="tab-journey">
+            <div class="journey-steps">
+              <div class="step-card">
+                <span class="step-num">01</span>
+                <h4>Search Subject / Topic</h4>
+                <p>Select course code and difficult topic, or filter by semester and unit.</p>
+              </div>
+              <div class="step-card">
+                <span class="step-num">02</span>
+                <h4>Watch Peer Tutorial</h4>
+                <p>View a simplified step-by-step tutorial recorded by a senior or classmate.</p>
+              </div>
+              <div class="step-card">
+                <span class="step-num">03</span>
+                <h4>Download PDF Notes</h4>
+                <p>Grab concise revision formulas and notes paired directly beside the video.</p>
+              </div>
+              <div class="step-card">
+                <span class="step-num">04</span>
+                <h4>Ask Remaining Doubts</h4>
+                <p>Jump into the subject-wise WhatsApp group or ask the AI doubt bot.</p>
+              </div>
+              <div class="step-card">
+                <span class="step-num">05</span>
+                <h4>Contribute Back</h4>
+                <p>Upload your own tutorial or notes in strong subjects to earn mentor credits.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dt-panel" id="tab-arch">
+            <div class="arch-grid">
+              <div class="card">
+                <h4>1. Discovery Layer</h4>
+                <p>Course code, semester, unit &amp; difficulty topic search.</p>
+              </div>
+              <div class="card">
+                <h4>2. Tutorial Layer</h4>
+                <p>Peer-uploaded topic videos with playback speed &amp; clarity ratings.</p>
+              </div>
+              <div class="card">
+                <h4>3. Notes Layer</h4>
+                <p>Structured PDF notes attached directly to each tutorial.</p>
+              </div>
+              <div class="card">
+                <h4>4. Doubt-Support Layer</h4>
+                <p>One-click subject WhatsApp groups + AI bot webhook alerts.</p>
+              </div>
+              <div class="card">
+                <h4>5. Contribution Layer</h4>
+                <p>Reciprocal skill barter enabling learners to become peer mentors.</p>
+              </div>
+              <div class="card">
+                <h4>6. Tech Stack Layer</h4>
+                <p>HTML/React frontend, Node.js APIs, Firebase storage &amp; WhatsApp Cloud Bot.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dt-panel" id="tab-scope">
+            <div class="two-col-grid">
+              <div class="card">
+                <h3>Real-World Validation Checklist</h3>
+                <ul class="clean-list">
+                  <li><strong>Content Accuracy:</strong> Ensure peer videos &amp; PDFs match current LPU syllabus units.</li>
+                  <li><strong>Group Moderation:</strong> Manage WhatsApp invite links &amp; prevent spam.</li>
+                  <li><strong>Privacy &amp; Consent:</strong> Protect student phone numbers &amp; learning activity data.</li>
+                  <li><strong>Anti-Manipulation:</strong> Normalize PRS upvotes &amp; downloads fairly.</li>
+                </ul>
+              </div>
+              <div class="card">
+                <h3>Scalability &amp; Future Roadmap</h3>
+                <ul class="clean-list">
+                  <li><strong>Full Cloud Sync:</strong> Live Firebase authentication &amp; cloud storage.</li>
+                  <li><strong>WhatsApp Cloud Bot:</strong> Automated 24/7 doubt routing via Node.js webhook.</li>
+                  <li><strong>Mentor Credits:</strong> Campus-wide verified skill badges and recognition.</li>
+                  <li><strong>Offline Mode:</strong> Lightweight downloadable notes for low-connectivity zones.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Dedicated WhatsApp AI Bot & Alert Connector -->
+    <section class="section section-alt" id="whatsapp-alerts">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Real-Time Notification Bridge</span>
+            <h2>WhatsApp AI Bot &amp; Live Alert Connector</h2>
+            <p>Connect your WhatsApp number or Bot Webhook URL to receive instant alerts whenever a student posts a doubt, uploads a skill tutorial, or asks the AI bot.</p>
+          </div>
+        </div>
+
+        <div class="wa-connector-grid">
+          <!-- Configuration Panel -->
+          <div class="card wa-config-card reveal">
+            <h3>Configure Website → WhatsApp Alerts</h3>
+            <p class="muted-text">Choose how this website notifies your WhatsApp when new doubts or uploads happen:</p>
+
+            <form id="waSettingsForm" class="stack-form">
+              <div class="form-group">
+                <label for="waTargetPhone">Your WhatsApp Number (with country code)</label>
+                <input type="tel" id="waTargetPhone" placeholder="e.g., 919876543210" />
+              </div>
+
+              <div class="form-group">
+                <label for="waAlertMode">Alert Delivery Mode</label>
+                <select id="waAlertMode">
+                  <option value="wame">Direct WhatsApp Click-to-Send (wa.me — Zero Setup)</option>
+                  <option value="callmebot">CallMeBot Free Personal WhatsApp API (Auto Background Alert)</option>
+                  <option value="webhook">Custom WhatsApp AI Bot Webhook (Included Node.js Server)</option>
+                </select>
+              </div>
+
+              <div class="form-group conditional-field" id="callmebotKeyGroup" hidden>
+                <label for="callmebotApiKey">CallMeBot API Key</label>
+                <input type="text" id="callmebotApiKey" placeholder="Enter your CallMeBot API key" />
+                <small>Free personal WhatsApp alerts: message <code>I allow callmebot to send me messages</code> to +34 644 71 81 99.</small>
+              </div>
+
+              <div class="form-group conditional-field" id="webhookUrlGroup" hidden>
+                <label for="waWebhookUrl">Bot Webhook Endpoint URL</label>
+                <input type="url" id="waWebhookUrl" placeholder="https://your-bot-host.onrender.com/api/notify" />
+                <small>Works with the ready-to-deploy Express server inside the <code>whatsapp-bot/</code> folder.</small>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="autoNotifyUploads" checked />
+                  <span>Auto-trigger alert when someone shares a tutorial/note or posts a doubt</span>
+                </label>
+              </div>
+
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary">Save Alert Settings</button>
+                <button type="button" class="btn btn-whatsapp" id="sendTestAlertBtn">Send Test WhatsApp Alert</button>
+              </div>
+            </form>
+
+            <div class="alert-log-box">
+              <div class="alert-log-header">
+                <strong>Recent Alert Dispatch Log</strong>
+                <button class="text-btn" id="clearAlertLogBtn">Clear</button>
+              </div>
+              <ul id="alertLogList" class="alert-log-list"></ul>
+            </div>
+          </div>
+
+          <!-- Interactive WhatsApp AI Bot Simulator & Deployment Info -->
+          <div class="card wa-bot-showcase reveal delay-1">
+            <div class="wa-phone-frame">
+              <div class="wa-phone-top">
+                <div class="wa-avatar">AI</div>
+                <div>
+                  <strong>SkillExchange Doubt Bot</strong>
+                  <small>Automated Timestamp &amp; PDF Matcher</small>
+                </div>
+              </div>
+
+              <div class="wa-phone-messages" id="waShowcaseMessages"></div>
+
+              <form class="wa-phone-input" id="waShowcaseForm">
+                <input type="text" id="waShowcaseInput" placeholder="Try: 'AVL rotation', 'B-Tree', 'Normalization', 'React'..." required />
+                <button type="submit" class="btn btn-whatsapp btn-sm">Send</button>
+              </form>
+            </div>
+
+            <div class="bot-deploy-note">
+              <strong>Need 24/7 two-way WhatsApp Bot?</strong>
+              <p>This repository includes a complete <code>whatsapp-bot/server.js</code> webhook (Meta WhatsApp Cloud API + AI Doubt Matcher) ready to deploy free on Render or Railway.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Team & Institutional Details -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Lovely Professional University</span>
+            <h2>Project Team &amp; Faculty Mentor</h2>
+            <p>School of Computer Science &amp; Engineering • Course: INT335 Design Thinking (L-T-P 2-0-0 | 2 Credits | Session 2026–27)</p>
+          </div>
+          <div class="mentor-pill reveal">
+            <span class="mentor-label">Faculty Mentor</span>
+            <strong>Kamalpreet Kaur Bagral</strong>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <article class="card team-card reveal">
+            <div class="team-avatar">RN</div>
+            <div>
+              <h3>Reddipalli Nikhil Eeswar</h3>
+              <span class="reg-no">Reg. No: 12504692</span>
+              <p class="role-tag">Team Lead &amp; Documentation</p>
+              <p class="team-desc">Led the project team, structured workflow vision, and prepared final project documentation.</p>
+            </div>
+          </article>
+
+          <article class="card team-card reveal delay-1">
+            <div class="team-avatar">SP</div>
+            <div>
+              <h3>Swapnil Pandey</h3>
+              <span class="reg-no">Reg. No: 12507409</span>
+              <p class="role-tag">User Research</p>
+              <p class="team-desc">Conducted student learner research and identified lecture comprehension &amp; resource fragmentation gaps.</p>
+            </div>
+          </article>
+
+          <article class="card team-card reveal delay-2">
+            <div class="team-avatar">PK</div>
+            <div>
+              <h3>Piyush Kumar</h3>
+              <span class="reg-no">Reg. No: 12513874</span>
+              <p class="role-tag">UI/UX Designer</p>
+              <p class="team-desc">Designed the unified 3-slot learning interface connecting tutorials, notes, and WhatsApp groups.</p>
+            </div>
+          </article>
+
+          <article class="card team-card reveal">
+            <div class="team-avatar">PR</div>
+            <div>
+              <h3>Prince Ramesh Yadav</h3>
+              <span class="reg-no">Reg. No: 12513601</span>
+              <p class="role-tag">Testing</p>
+              <p class="team-desc">Defined task-based usability evaluation and verified platform navigation &amp; responsiveness.</p>
+            </div>
+          </article>
+
+          <article class="card team-card reveal delay-1">
+            <div class="team-avatar">AS</div>
+            <div>
+              <h3>Amit Shukla</h3>
+              <span class="reg-no">Reg. No: 12510758</span>
+              <p class="role-tag">Tech Lead</p>
+              <p class="team-desc">Architected the web application, PRS scoring model, and WhatsApp AI doubt bot integration.</p>
+            </div>
+          </article>
+
+          <article class="card team-card reveal delay-2">
+            <div class="team-avatar">PM</div>
+            <div>
+              <h3>Pratik Mahapatra</h3>
+              <span class="reg-no">Reg. No: 12514948</span>
+              <p class="role-tag">Team Supporter</p>
+              <p class="team-desc">Supported cross-team activities, resource organization, and project coordination.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Student Skill Exchange Programme</strong>
+        <p>Lovely Professional University • School of Computer Science &amp; Engineering • INT335 Design Thinking (2026–27)</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hub">Skill Hub</a>
+        <a href="#prs-ai">PRS Formula</a>
+        <a href="#whatsapp-alerts">WhatsApp Bot</a>
+        <a href="#team">Team</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Navigation & WhatsApp Assistant Widget -->
+  <div class="floating-widget" id="floatingWidget">
+    <div class="floating-chat-popover" id="floatingChatPopover" hidden>
+      <div class="popover-head">
+        <div>
+          <strong>WhatsApp AI Quick Bot</strong>
+          <small>Instant doubt answer &amp; alert sender</small>
+        </div>
+        <button class="close-btn" id="closeFloatingChat" aria-label="Close quick bot">×</button>
+      </div>
+      <div class="popover-body" id="floatingBotMessages"></div>
+      <form class="popover-foot" id="floatingBotForm">
+        <input type="text" id="floatingBotInput" placeholder="Ask any topic doubt..." required />
+        <button type="submit" class="btn btn-whatsapp btn-sm">Send</button>
+      </form>
+    </div>
+
+    <div class="floating-buttons">
+      <button class="fab fab-top" id="backToTopBtn" title="Back to top" aria-label="Scroll back to top" hidden>↑</button>
+      <button class="fab fab-wa" id="toggleFloatingChatBtn" title="Open WhatsApp AI Bot" aria-label="Open WhatsApp AI Doubt Bot">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span class="fab-badge">AI</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Quick Command / Search Navigation Modal (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmdModal" hidden>
+    <div class="modal-dialog cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdTitle">
+      <div class="cmd-input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdSearchInput" placeholder="Jump to subject, topic, section, or team member..." aria-label="Quick navigation search" />
+        <button class="close-btn" id="closeCmdBtn" aria-label="Close search">Esc</button>
+      </div>
+      <div class="cmd-results" id="cmdResults"></div>
+    </div>
+  </div>
+
+  <!-- Contribute / Share Skill Modal -->
+  <div class="modal-backdrop" id="contributeModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="contributeModalTitle">
+      <div class="modal-head">
+        <h3 id="contributeModalTitle">Contribute a Skill Resource</h3>
+        <button class="close-btn" id="closeContributeBtn" aria-label="Close modal">×</button>
+      </div>
+      <form id="contributeForm" class="stack-form">
+        <div class="two-col-form">
+          <div class="form-group">
+            <label for="contribCourse">Course Code</label>
+            <input type="text" id="contribCourse" placeholder="e.g., CSE205" required />
+          </div>
+          <div class="form-group">
+            <label for="contribSemester">Semester</label>
+            <select id="contribSemester">
+              <option value="Sem 1">Sem 1</option>
+              <option value="Sem 2">Sem 2</option>
+              <option value="Sem 3" selected>Sem 3</option>
+              <option value="Sem 4">Sem 4</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contribTopic">Topic Title</label>
+          <input type="text" id="contribTopic" placeholder="e.g., Dijkstra's Shortest Path Algorithm" required />
+        </div>
+
+        <div class="two-col-form">
+          <div class="form-group">
+            <label for="contribMentor">Your Name</label>
+            <input type="text" id="contribMentor" placeholder="Student / Peer Mentor Name" required />
+          </div>
+          <div class="form-group">
+            <label for="contribUnit">Unit</label>
+            <input type="text" id="contribUnit" placeholder="e.g., Unit 4" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contribSummary">Key Revision Points (comma-separated)</label>
+          <textarea id="contribSummary" rows="2" placeholder="Greedy edge relaxation, Priority queue O((V+E) log V), Non-negative weights only" required></textarea>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">Publish to Skill Hub (+10 Mentor Credits)</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
