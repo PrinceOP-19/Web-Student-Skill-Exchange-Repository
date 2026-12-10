@@ -1,0 +1,14 @@
+{
+  "name": "student-skill-exchange-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp AI Doubt Bot & Alert Webhook for Student Skill Exchange Programme (LPU INT335)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
